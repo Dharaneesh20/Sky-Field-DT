@@ -1,0 +1,12 @@
+# Root Python virtual environment
+.venv/
+
+# Frontend
+/frontend/.env
+/frontend/node_modules/
+
+# Backend
+/backend/.env
+
+# Server
+/server/node_modules/
